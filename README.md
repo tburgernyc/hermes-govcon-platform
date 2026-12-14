@@ -19,7 +19,7 @@ It is the production system behind [BurgerGov](https://burgergov.com) (Burger Co
 - Role-based access, TOTP two-factor login, account lockout and rate limiting
 - Untrusted text is fenced off before it reaches the AI, and AI calls fail closed
 - Strict security headers (CSP/HSTS) and error reporting that scrubs secrets
-- SSRF protection on outbound fetches, and a gitleaks secret-scanning config
+- SSRF protection on outbound fetches, and secret scanning in CI (gitleaks)
 
 ## Architecture (Turborepo + pnpm monorepo)
 | Path | Role |

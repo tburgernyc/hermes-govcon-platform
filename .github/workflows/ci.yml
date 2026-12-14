@@ -149,7 +149,7 @@ jobs:
   # container. Secret-free (Phase 2 makes NO AI calls, so ANTHROPIC_API_KEY is deliberately absent —
   # CLAUDE.md §4). The suite's global-setup migrates the DB and seeds its own admin/vendor fixtures.
   web-e2e:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04  # Playwright has no browser build for ubuntu-latest (26.04) yet
     services:
       postgres:
         image: pgvector/pgvector:pg16
